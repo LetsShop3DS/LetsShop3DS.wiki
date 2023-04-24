@@ -13,7 +13,7 @@ At the end of this guide, you're going to be able to connect to Let's Shop. Let'
 # Special note about the patch
 To be sure the patch will work, press SELECT on boot to access Luma3DS menu.
 
-Select "Enable loading external FIRMs and modules".
+Select "Enable loading external FIRMs and modules" and "Enable Game Patching".
 
 It should now work.
 
