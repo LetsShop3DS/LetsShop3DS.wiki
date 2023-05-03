@@ -24,7 +24,7 @@ It should now work.
 4. Select your connection, and click Modify.
 5. Go to the 2nd page, and hit "Proxy server"
 6. Enable the proxy server, and click "Proxy settings"
-7. Put "34.70.17.98" as host, and 3128 as the port.
+7. Put "35.192.120.249" as host, and 3128 as the port.
 8. Go to the 2nd page of the Proxy Settings, enable the automatic authentication, and click Authentication Settings.
 9. Put "letsshop" as username, and "Getyour3dsRe@dy!" as the password.
 10. Save the connection with updated settings.
