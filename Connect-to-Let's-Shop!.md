@@ -7,11 +7,11 @@ Put the .3dsx file inside the "3ds" folder inside your hacked 3DS SD card, then 
 # Welcome!
 At the end of this guide, you're going to be able to connect to Let's Shop. Let's begin!
 
-1. Download the patch [here](https://github.com/LetsShop3DS/LetsShop3DS/releases/download/1.0/letsPatch.zip)
-2. Plug in your 3DS SD Card into your computer.
-3. Open the ZIP file, select your 3DS region, and extract the luma folder to the root of the SD Card. Replace/merge any file if there is the need to.
+1. Download the patch [here](https://github.com/LetsShop3DS/LetsShop3DS/releases/download/1.0/lets_Shop_Patch.zip)
+2. Plug your 3DS SD Card into your computer.
+3. Open the ZIP file, go to your 3DS region folder, and extract the luma folder to the root of the SD Card. Replace/merge any file if there is the need to.
 4. Plug the 3DS SD Card back into the 3DS.
-5. Press SELECT while booting the 3DS, and you should go to "Luma3DS Configuration". If you spawn to the home menu, follow [this guide](https://3ds.hacks.guide)
+5. Press SELECT while booting the 3DS, and you should go to "Luma3DS Configuration". If you get the home menu screen instead, follow [this guide](https://3ds.hacks.guide)
 6. Press A on "Enable loading external FIRMs and modules" and "Enable game patching".
 7. Press START.
 
