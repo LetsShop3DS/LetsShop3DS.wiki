@@ -10,3 +10,8 @@ To get your games back, you need to get the titleID of every games you purchased
 
 ### Q: I have an error by trying to download a game
 A: this is a known issue for the USA region, the reason is unknown yet.
+
+### Q: I can't make a system update
+A: this is caused by the let's shop patches, there is 2 workaround for this:
+- Temporary disable the patches: go to the luma configuration menu (hold select while booting) and unselect "enable game patching" then you can make the system update and don't forget to enable game patching back when it's updated.
+- Use safemode: hold the following buttons with the console powered off: L+R+A+dpad UP and press power while keeping those buttons held. It should show you a system update menu and you can update from here.
