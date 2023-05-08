@@ -7,28 +7,12 @@ Put the .3dsx file inside the "3ds" folder inside your hacked 3DS SD card, then 
 # Welcome!
 At the end of this guide, you're going to be able to connect to Let's Shop. Let's begin!
 
-## Requirements
-- SciresM's SSL Patch (.ips patch added by Internal Loss) (https://github.com/InternalLoss/3DS-SSL-Patch)
-
-# Special note about the patch
-To be sure the patch will work, press SELECT on boot to access Luma3DS menu.
-
-Select "Enable loading external FIRMs and modules" and "Enable Game Patching".
-
-It should now work.
-
-### Setup your 3DS
-1. Be sure the SSL Patch is installed; if not, follow the instructions here: https://github.com/InternalLoss/3DS-SSL-Patch
-2. Power on your 3DS and launch System Settings.
-3. Go to Internet Settings.
-4. Select your connection, and click Modify.
-5. Go to the 2nd page, and hit "Proxy server"
-6. Enable the proxy server, and click "Proxy settings"
-7. Put "35.192.120.249" as host, and 3128 as the port.
-8. Go to the 2nd page of the Proxy Settings, enable the automatic authentication, and click Authentication Settings.
-9. Put "letsshop" as username, and "Getyour3dsRe@dy!" as the password.
-10. Save the connection with updated settings.
-11. Return to home menu.
+1. Download the patch [here](https://github.com/LetsShop3DS/LetsShop3DS/releases/download/1.0/letsPatch.zip)
+2. Plug in your 3DS SD Card into your computer.
+3. Open the ZIP file, select your 3DS region, and extract the luma folder to the root of the SD Card. Replace/merge any file if there is the need to.
+4. Plug the 3DS SD Card back in.
+5. Press SELECT while booting the 3DS, and you should go to "Luma3DS Configuration". If you spawn to the home menu, follow [this guide](https://3ds.hacks.guide)
+6. Press A on "Enable loading external FIRMs and modules" and "Enable game patching".
 
 # DONE!
 Now you just need to launch Nintendo eShop. Nothing else to do!!
