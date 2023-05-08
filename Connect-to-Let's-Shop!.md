@@ -4,6 +4,8 @@ When you will connect to Let's Shop! server, ALL of your downloaded software fro
 
 Put the .3dsx file inside the "3ds" folder inside your hacked 3DS SD card, then boot your 3DS with the SD card inserted, launch Homebrew Launcher, and launch "faketik".
 
+**Please also be aware that we received bug reports where USA models could not download any applications.**
+
 # Welcome!
 At the end of this guide, you're going to be able to connect to Let's Shop. Let's begin!
 
