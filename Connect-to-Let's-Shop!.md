@@ -13,6 +13,7 @@ At the end of this guide, you're going to be able to connect to Let's Shop. Let'
 4. Plug the 3DS SD Card back into the 3DS.
 5. Press SELECT while booting the 3DS, and you should go to "Luma3DS Configuration". If you spawn to the home menu, follow [this guide](https://3ds.hacks.guide)
 6. Press A on "Enable loading external FIRMs and modules" and "Enable game patching".
+7. Press START.
 
 # DONE!
 Now you just need to launch Nintendo eShop. Nothing else to do!!
