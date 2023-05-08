@@ -18,4 +18,5 @@ At the end of this guide, you're going to be able to connect to Let's Shop. Let'
 7. Press START.
 
 # DONE!
-Now you just need to launch Nintendo eShop. Nothing else to do!!
+Now you just need to launch Nintendo eShop!
+You may also look at the [FAQ](https://github.com/LetsShop3DS/LetsShop3DS/wiki/FAQ) if you have any questions, or join our [discord server](https://discord.com/invite/WHrpZvVgdK) if you need support or answers to questions not present in the FAQ.
