@@ -1,5 +1,6 @@
 # Welcome to the LetsShop3DS wiki!
+## Index:
 
-[Go to let's shop setup instructions](https://github.com/LetsShop3DS/LetsShop3DS/wiki/Connect-to-Let's-Shop!)
+- [Let's Shop setup instructions](https://github.com/LetsShop3DS/LetsShop3DS/wiki/Connect-to-Let's-Shop!)
 
-[Go to Frequently asked questions](https://github.com/LetsShop3DS/LetsShop3DS/wiki/FAQ)
+- [Frequently Asked Questions](https://github.com/LetsShop3DS/LetsShop3DS/wiki/FAQ)
