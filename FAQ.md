@@ -15,3 +15,8 @@ A: This is a known issue for the USA region, the reason is unknown yet.
 A: This is caused by the let's shop patches, there is 2 workaround for this:
 - Temporary disable the patches: go to the luma configuration menu (hold select while booting) and unselect "enable game patching" then you can make the system update and don't forget to enable game patching back when it's updated.
 - Use safemode: hold the following buttons with the console powered off: `L + R + A + dpad UP` and press the power button while keeping those buttons held. It should show you a system update menu and you can update from here.
+
+### Q: Where can I check for updates and new apps without opening the Nintendo eShop?
+A: You can use Let's Shop! web interface. It is available [here](https://rixy.eu.org). Sign up for an account if you don't already have one.
+
+You can find your 3DS Key for signing up by going to Nintendo eShop Settings (_while being connected to Let's Shop_), then clicking on "Transactions".
