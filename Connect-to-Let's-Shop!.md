@@ -1,4 +1,8 @@
-# IMPORTANT!
+# Let's Shop has been closed; thank you for using the service.
+# Do not follow these instructions, the server has been shutdown.
+
+
+## IMPORTANT!
 
 When you will connect to Let's Shop! server, ALL of your downloaded software from the official Nintendo eShop servers is going to be hidden. To show them again, use [faketik](https://github.com/ihaveamac/faketik/releases/latest/).
 
