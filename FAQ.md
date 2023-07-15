@@ -1,5 +1,8 @@
 # FAQ:
 
+### Q: I can't connect to Let's Shop! It says 007-2100!!!!!
+A: The Let's Shop service has been shutdown. Thank you for using Let's Shop, the server is down.
+
 ### Q: Will my purchased games disappear?
 A: Yes, but you can run [faketik](https://github.com/ihaveamac/faketik/releases) to get them back.
 
